@@ -27,6 +27,9 @@ TARGET_DOZE_TAP_PULSE_SUPPORTED ?= true
 TARGET_DOZE_DOUBLE_TAP_PULSE_SUPPORTED ?= true
 TARGET_DOZE_PICKUP_PULSE_SUPPORTED ?= true
 TARGET_DOZE_SIDE_FPS_PULSE_SUPPORTED ?= true
+# High Brightness Mode (HBM)
+HBM_SUPPORTED := true
+HBM_NODE := /sys/class/backlight/panel0-backlight/hbm_mode
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_guacamole
