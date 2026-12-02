@@ -29,9 +29,7 @@ HBM_NODE := /sys/class/backlight/panel0-backlight/hbm_mode
 
 # OPlusExtras
 PRODUCT_PACKAGES += \
-    OPlusExtras \
-    tri-state-key-calibrate \
-    OPlusExtrasConfigGuacamole
+    tri-state-key-calibrate 
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 3120
